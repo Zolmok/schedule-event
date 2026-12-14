@@ -13,19 +13,19 @@ I've written a blog post about my efforts you can read [here](https://zolmok.org
 ---
 
 <p align="center">
-  <img width="723" src="https://github.com/Zolmok/schedule-event/blob/master/docs/step-1.png">
+  <img width="723" src="docs/step-1.png">
 </p>
 
 ---
 
 <p align="center">
-  <img width="723" src="https://github.com/Zolmok/schedule-event/blob/master/docs/step-2.png">
+  <img width="723" src="docs/step-2.png">
 </p>
 
 ---
 
 <p align="center">
-  <img width="723" src="https://github.com/Zolmok/schedule-event/blob/master/docs/step-3.png">
+  <img width="723" src="docs/step-3.png">
 </p>
 
 ---
